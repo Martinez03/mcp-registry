@@ -1,0 +1,25 @@
+name: fanowl
+type: remote
+meta:
+  category: web-scraping
+  tags:
+    - web-scraping
+    - social-media
+    - data-extraction
+    - transcripts
+    - remote
+about:
+  title: FanOwl
+  description: Public TikTok, Instagram, YouTube, X, LinkedIn, Facebook, Threads and Bluesky data for AI agents. Get profiles, posts, videos, comments, search results and transcripts, plus the Meta, Google and LinkedIn ad libraries, as JSON.
+  icon: https://fanowl.dev/logo.png
+remote:
+  transport_type: streamable-http
+  url: https://api.fanowl.dev/mcp
+  headers:
+    x-api-key: "${FANOWL_API_KEY}"
+config:
+  description: Requires a FanOwl API key. Create one at https://fanowl.dev/app (100 free credits on signup, no card).
+  secrets:
+    - name: fanowl.api_key
+      env: FANOWL_API_KEY
+      example: <YOUR_API_KEY>
